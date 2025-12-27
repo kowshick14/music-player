@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player</title>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<article class="screen">
+  <input type="checkbox" value="None" id="magicButton" name="check" />
+  <label class="main" for="magicButton"></label>
+  <div class="coverImage"></div>
+  <div class="search"></div>
+  <div class="bodyPlayer"></div>
+  <table class="list">
+    <tr class="song">
+      <td class="nr"><h5>1</h5></td>
+      <td class="title"><h6>Heavydirtysoul</h6></td>
+      <td class="length"><h5>3:54</h5></td>
+      <td><input type="checkbox" id="heart"/><label class="zmr" for="heart"></label></td>
+    </tr>
+    <tr class="song">
+      <td class="nr"><h5>2</h5></td>
+      <td class="title"><h6 style="color:#ff564c;">StressedOut</h6></td>
+      <td class="length"><h5>3:22</h5></td>
+      <td><input type="checkbox" id="heart1" checked /><label class="zmr" for="heart1"></label></td>
+    </tr>
+    <tr class="song">
+      <td class="nr"><h5>3</h5></td>
+      <td class="title"><h6>Ride</h6></td>
+      <td class="length"><h5>3:34</h5></td>
+      <td><input type="checkbox" id="heart2"/><label class="zmr" for="heart2"></label></td>
+    </tr>
+  </table>
+  <div class="shadow"></div>
+  <div class="bar"></div>
+  <div class="info">
+    <h4>STRESSED OUT</h4>
+    <h3>twenty one pilots - Blurryface</h3>
+  </div>
+  <audio preload="auto" id="audio">
+    <source src="http://www.jplayer.org/audio/mp3/Miaow-02-Hidden.mp3">
+    <source src="http://www.jplayer.org/audio/mp3/Miaow-02-Hidden.ogg">
+  </audio>
+  <table class="player">
+    <tr>
+      <td><input type="checkbox" id="backward"/><label class="backward" for="backward"></label></td>
+      <td><input type="checkbox" id="play" onclick="togglePlayPause()"/><label class="play" for="play"></label></td>
+      <td><input type="checkbox" id="forward"/><label class="forward" for="forward"></label></td>
+    </tr>
+  </table>
+  <table class="footer">
+    <tr>
+      <td><input type="checkbox" id="love" checked /><label class="love" for="love"></label></td>
+      <td><input type="checkbox" id="shuffle"/><label class="shuffle" for="shuffle"></label></td>
+      <td><input type="checkbox" id="repeat" checked /><label class="repeat" for="repeat"></label></td>
+      <td><input type="checkbox" id="options"/><label class="options" for="options"></label></td>
+    </tr>
+  </table>
+  <div class="current">
+    <h2>STRESSED OUT</h2>
+  </div>
+</article>
+</body>
+</html>
